@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Creating and Keeping Zombies"
+date: 2026-12-09
+---
+
+Two stories fit and also what is the definition of zombies? 
 
 Simple logic: 
 Keep the zombies. 
