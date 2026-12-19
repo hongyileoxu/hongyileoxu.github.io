@@ -26,6 +26,10 @@ When a firm has substantial financial resources but relatively limited internal 
 
 Corporate venture capital (CVC) is one example of this approach. Bending Spoons represents a more aggressive version, combining elements of venture investing, acquisitions, and roll-up strategies. As noted in the article, more than three-quarters of its acquisitions have occurred within the past three years, illustrating how rapidly the company has pursued external growth.
 
+### Different from VC (updated August 18, 2026) 
+
+This business model of Bending Spoons is different from VC actually and is more aligned with PE without an exit. 
+
 ### Market Performance
 
 <div class="tradingview-widget-container">
