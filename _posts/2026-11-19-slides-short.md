@@ -22,4 +22,4 @@ dataset:
 - https://sites.google.com/site/krisromerocortes/data 
 
 ----------------------
-Westlaw: <img width="875" height="656" alt="image" src="https://github.com/user-attachments/assets/e3377f68-dfed-4dd7-9efa-ee4053c6d218" />
+step 1: <img width="875" height="656" alt="image" src="https://github.com/user-attachments/assets/e3377f68-dfed-4dd7-9efa-ee4053c6d218" />
